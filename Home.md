@@ -4,6 +4,8 @@
 
 [2. **Спецификация**](https://github.com/Sos0Burger/RegistrationSystem/wiki/Спецификация)
 
+[3. **Функциональные требования**](https://github.com/Sos0Burger/RegistrationSystem/wiki/3.-Функциональные-требования)
+
 [4. **Диаграмма вариантов использования**](https://github.com/Sos0Burger/RegistrationSystem/wiki/Диаграмма-вариантов-использования)
 
 [5. **Диаграмма классов**](https://github.com/Sos0Burger/RegistrationSystem/wiki/Диаграмма-классов)
